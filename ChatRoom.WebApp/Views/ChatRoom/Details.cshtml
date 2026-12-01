@@ -89,6 +89,8 @@
 @section Scripts {
 	<script>
 		var messageBody = document.querySelector('#messageBox');
-		messageBody.scrollTop = messageBody.scrollHeight - messageBody.clientHeight;
+		if (messageBody) {
+			messageBody.scrollTop = messageBody.scrollHeight - messageBody.clientHeight;
+		}
 	</script>
 }

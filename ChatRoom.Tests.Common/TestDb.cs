@@ -14,7 +14,7 @@ namespace ChatRoom.Tests.Common
 
         public TestDb()
         {
-            this.uniqueDbName = $"ChatRoom-TestDb-{DateTime.Now.Ticks}";
+            this.uniqueDbName = $"ChatRoom-TestDb-{Guid.NewGuid()}";
             this.SeedDatabase();
         }
 

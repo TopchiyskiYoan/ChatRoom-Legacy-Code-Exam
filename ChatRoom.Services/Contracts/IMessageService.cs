@@ -4,6 +4,6 @@ namespace ChatRoom.Services.Contracts
 {
     public interface IMessageService
     {
-        // Add methods here
+        Task<int> SaveMessageAsync(int chatRoomId, string ownerId, string content);
     }
 }

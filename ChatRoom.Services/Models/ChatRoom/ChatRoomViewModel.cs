@@ -1,11 +1,14 @@
-﻿using System.Collections.Generic;
-using ChatRoom.WebApp.Models.Message;
+using System.Collections.Generic;
 
-namespace ChatRoom.WebApp.Models.ChatRoom
+using ChatRoom.Services.Models.Message;
+
+namespace ChatRoom.Services.Models.ChatRoom
 {
     public class ChatRoomViewModel
     {
         public int Id { get; init; }
+
+        public string Name { get; init; }
 
         public string CurrentUser { get; init; }
 
